@@ -1,0 +1,33 @@
+{
+  "name": "eva-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "node tests/preview.mjs",
+    "lint": "eslint src tests",
+    "typecheck": "next typegen && tsc --noEmit",
+    "test": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "geist": "^1.10.0",
+    "lucide-react": "^1.92.0",
+    "motion": "^15.0.3",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.2",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3",
+    "sirv": "^3.0.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3"
+  }
+}
