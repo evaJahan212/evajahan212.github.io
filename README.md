@@ -1,6 +1,6 @@
 # Eva Jahan · evajahan212.github.io
 
-Personal portfolio built with Next.js App Router, TypeScript, Tailwind CSS, Motion, Lucide and locally bundled Geist. The home page and five case studies are generated at build time. Dark navy is the default. The theme button stores a preference in localStorage.
+Personal portfolio built with Next.js App Router, TypeScript, Tailwind CSS, Motion, Lucide and locally bundled Geist. The home page and seven case studies are generated at build time. Dark navy is the default. The theme button stores a preference in localStorage.
 
 ## Local setup
 
@@ -35,6 +35,14 @@ npm start
 
 Stop the development server before building. The browser test requires installed Google Chrome and a completed build. It starts and stops its own localhost server on port 3197. It checks five viewport widths, navigation, filtering, theme storage, keyboard tabs, details, email controls, project routes and metadata endpoints. Screenshots go to the OS temporary directory under eva320.png through eva1440.png. The draft test uses a dummy message and never sends email. Use npm start separately to review the production build.
 
+## Portfolio media and games
+
+The six previews in public/projects use four local application captures (Job Portal, TravelMatrix, Pashe Thakbo and MeghBhed), the title excerpt from the EyeGuard test plan and the saved logistic regression plot from the midterm authorship notebook. These are frontend captures and source artifacts. No new model training or clinical evaluation is implied. PlanPro retains a conceptual illustration until the repository is available.
+
+Update the preview tuple on a project in src/data/index.ts with the PNG basename, caption and accessible description. ProjectPreview.tsx shares a native zoom dialog across the homepage and case studies.
+
+Super Tic-Tac-Toe is a two-player local game. The small board map selects a board when the choice is free. Memory pairs is single-player. Switching games or restarting clears the current round. Both games live in src/components/Games.tsx and require no backend.
+
 ## Editing
 
 - src/data/index.ts holds the profile, skills, timeline, highlights and project records. Slugs generate routes and sitemap entries. The repo field is the repository name relative to Eva’s GitHub profile. Keep PlanPro unlinked until its owner and URL are confirmed.
@@ -42,7 +50,7 @@ Stop the development server before building. The browser test requires installed
 - src/components contains navigation, interactive sections and the SVG illustrations. To replace the monogram or conceptual figures, put owner-approved images in public and use next/image with dimensions, responsive sizes and meaningful alt text. Update the figure labels and captions accordingly.
 - src/app also contains the icon, social image, sitemap and crawler settings. tests/browser.mjs provides the Playwright smoke suite.
 
-Only add a CV download after the owner approves a sanitised PDF. Remove phone, referee details and sensitive metadata before placing any asset in public. No certificate files are bundled. When adding approved certificates, use a native modal dialog with focus containment, Escape dismissal and focus restoration.
+The download uses public/Eva-Jahan-CV.pdf. Keep the original CV outside public. Use only an owner-approved sanitised PDF for release. Remove phone, referee details and sensitive metadata before placing any asset in public. No certificate files are bundled. When adding approved certificates, use a native modal dialog with focus containment, Escape dismissal and focus restoration.
 
 The contact form validates locally and opens a mailto draft. It depends on a configured email app and long drafts may exceed client URL limits. A visible address and copy button provide a fallback. There is no delivery API or message storage. If adding a provider, keep credentials server-side, validate all fields on the server and apply rate limits and spam protection.
 

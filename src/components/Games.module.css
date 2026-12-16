@@ -1,0 +1,70 @@
+.games {
+  max-width: 720px;
+}
+.boards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+}
+.grid,
+.memory,
+.map {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  margin-top: 8px;
+}
+.grid button,
+.memory button {
+  aspect-ratio: 1;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 6px;
+  font-size: 26px;
+  color: var(--accent);
+}
+.grid button[aria-pressed="true"],
+.grid button:enabled:is(:hover, :focus-visible),
+.memory button:enabled:is(:hover, :focus-visible) {
+  background: var(--raised);
+  border-color: var(--accent);
+}
+.grid button:disabled,
+.memory button:disabled {
+  cursor: default;
+  color: var(--text);
+}
+.map {
+  margin: 0;
+  width: 80%;
+  gap: 0;
+  font-size: clamp(11px, 1vw, 16px);
+  line-height: 1.2;
+}
+.hint {
+  font:
+    15px ui-monospace,
+    monospace;
+  color: var(--muted);
+}
+.map span {
+  color: inherit;
+}
+.memory {
+  max-width: 410px;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 24px;
+}
+.reset {
+  margin-top: 16px;
+}
+@media (max-width: 600px) {
+  .boards {
+    grid-template-columns: minmax(0, 244px);
+    gap: 14px;
+  }
+  .map {
+    font-size: 14px;
+  }
+}

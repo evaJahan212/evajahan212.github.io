@@ -1,5 +1,7 @@
 import { ArrowDown, ArrowUpRight, MapPin, Plus } from "lucide-react";
 import { profile as p, highlights, skills, projects } from "@/data";
+import Games from "@/components/Games";
+import ProjectPreview from "@/components/ProjectPreview";
 import { Art } from "@/components/Art";
 import {
   ProjectShowcase,
@@ -37,6 +39,9 @@ function Hero() {
             </a>
             <a href={p.linkedin}>
               LinkedIn <ArrowUpRight />
+            </a>
+            <a href="/Eva-Jahan-CV.pdf" download>
+              Download CV <ArrowDown />
             </a>
           </div>
         </div>
@@ -85,7 +90,7 @@ export default function Home() {
         </h2>
         <ProjectShowcase>
           {projects.map((project, i) => (
-            <Art key={project.slug} index={i + 1} />
+            <ProjectPreview key={project.slug} project={project} index={i} />
           ))}
         </ProjectShowcase>
       </Reveal>
@@ -115,6 +120,12 @@ export default function Home() {
             </div>
           ))}
         </div>
+      </Reveal>
+      <Reveal id="games" className="split">
+        <h2>
+          <small>06 / Play</small>Mini-games
+        </h2>
+        <Games />
       </Reveal>
       <Reveal id="contact" className="split">
         <ContactForm />

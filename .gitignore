@@ -6,3 +6,5 @@ out/
 *.tsbuildinfo
 next-env.d.ts
 .vercel/
+# Keep original CVs out of source control. Only the public copy is for download.
+/*.pdf

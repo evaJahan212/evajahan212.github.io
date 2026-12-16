@@ -53,10 +53,7 @@ export function ProjectShowcase({ children }: { children: ReactNode }) {
         const i = projects.indexOf(project);
         return (
           <article key={project.slug} className="project grid12">
-            <figure>
-              {art[i]}
-              <figcaption>Concept illustration</figcaption>
-            </figure>
+            <figure>{art[i]}</figure>
             <div>
               <small>
                 0{i + 1} / {project.category}
@@ -138,7 +135,7 @@ export function ContactForm() {
     <div>
       <div>
         <h2>
-          <small>06 / Contact</small>Get in touch
+          <small>07 / Contact</small>Get in touch
         </h2>
         <a href={"mailto:" + p.email}>{p.email}</a>
         <button

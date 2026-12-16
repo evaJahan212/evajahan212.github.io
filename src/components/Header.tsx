@@ -3,7 +3,15 @@ import { useState, useRef, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import { Sun, Moon, Menu, X, ArrowUpRight } from "lucide-react";
-const nav = ["Home", "About", "Projects", "Skills", "Journey", "Contact"];
+const nav = [
+  "Home",
+  "About",
+  "Projects",
+  "Skills",
+  "Journey",
+  "Games",
+  "Contact",
+];
 export function Header() {
   const path = usePathname(),
     [active, setActive] = useState("Home"),

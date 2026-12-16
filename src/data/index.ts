@@ -45,11 +45,17 @@ export type Project = {
   summary: string;
   tools: string;
   repo?: string;
+  preview?: [string, string, string];
   details: [string, string][];
 };
 export const projects: Project[] = [
   {
     slug: "eyeguard-ai",
+    preview: [
+      "eye",
+      "Test plan · Title page excerpt",
+      "Title of the EyeGuard AI software test plan, version 1.0",
+    ],
     title: "EyeGuard AI",
     category: "Software Quality",
     summary:
@@ -69,6 +75,11 @@ export const projects: Project[] = [
   },
   {
     slug: "authorship-attribution",
+    preview: [
+      "nlp",
+      "Saved notebook output",
+      "Confusion matrix for logistic regression using TF-IDF, with predicted and true author labels",
+    ],
     title: "Authorship Attribution",
     category: "AI/NLP",
     summary:
@@ -92,6 +103,11 @@ export const projects: Project[] = [
   },
   {
     slug: "job-portal",
+    preview: [
+      "job",
+      "Web app · Sign in",
+      "Job Portal sign-in form for four account roles",
+    ],
     title: "Job Portal",
     category: "Web",
     summary:
@@ -115,6 +131,11 @@ export const projects: Project[] = [
   },
   {
     slug: "travelmatrix",
+    preview: [
+      "travel",
+      "Desktop app · Sign in",
+      "TravelMatrix login window with travel illustration",
+    ],
     title: "TravelMatrix",
     category: "Desktop",
     summary:
@@ -129,6 +150,54 @@ export const projects: Project[] = [
       [
         "Managing records",
         "The app supports creating, reading, updating and deleting both travel packages and user records. It stores the data in files.",
+      ],
+    ],
+  },
+  {
+    slug: "pashe-thakbo",
+    title: "Pashe Thakbo",
+    category: "Web",
+    repo: "Pashe_Thakbo",
+    tools: "Next.js · TypeScript · Bangla interface",
+    preview: [
+      "pashe",
+      "Web app · Home",
+      "Bangla support homepage with routes to evidence, reporting and support resources",
+    ],
+    summary:
+      "I was the Gender & Survivor-Safety Lead on a five-person team building a Bangla-first support companion for survivors of technology-facilitated gender-based violence.",
+    details: [
+      [
+        "Finding support",
+        "The site guides people to resources for preserving evidence, requesting content removal and finding legal and emotional support.",
+      ],
+      [
+        "Team role",
+        "My focus during the AiDEA Hackathon was gender and survivor safety.",
+      ],
+    ],
+  },
+  {
+    slug: "meghbhed",
+    title: "MeghBhed",
+    category: "Web",
+    repo: "MeghBhed",
+    tools: "NISAR · L-band radar · Vue · MapLibre",
+    preview: [
+      "megh",
+      "Web app · Overview",
+      "MeghBhed overview and map showing provisional flood results",
+    ],
+    summary:
+      "I collected and validated data for a six-person team exploring how radar can reveal flooding beneath tree cover.",
+    details: [
+      [
+        "The question",
+        "Can NASA–ISRO NISAR L-band radar help identify flooding in villages under tree cover where C-band maps can miss it?",
+      ],
+      [
+        "Map and data",
+        "The web interface presents a flood map and figures by upazila. The team labels these results as provisional.",
       ],
     ],
   },

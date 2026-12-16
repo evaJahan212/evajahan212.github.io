@@ -2,7 +2,7 @@ import { projects, profile } from "@/data";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
-import { Art } from "@/components/Art";
+import ProjectPreview from "@/components/ProjectPreview";
 type Props = { params: Promise<{ slug: string }> };
 export function generateStaticParams() {
   return projects.map(({ slug }) => ({ slug }));
@@ -38,8 +38,7 @@ export default async function Case(props: Props) {
           )}
         </div>
         <figure>
-          <Art index={i + 1} />
-          <figcaption>Concept illustration</figcaption>
+          <ProjectPreview project={p} index={i} />
         </figure>
       </div>
       {p.details.map(([title, body]) => (
